@@ -1,6 +1,10 @@
 # Turkey Run: Great Escape
 
-A make.fun entry for **turkey-run-game-01** ("Make the best turkey escape game").
+[![competition](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/Aldrinxjarot/turkey-run-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/Aldrinxjarot/turkey-run-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+
+A make.fun entry for **turkey-run-game-01** ("Make the best turkey escape game") — bounty: https://make.fun/bounty/turkey-run-game-01
 
 You are the turkey. Dinner is at six, the farmer has a carving knife, an oven
 and a head start — and the Freedom Woods are 1,500 m away. Run.
